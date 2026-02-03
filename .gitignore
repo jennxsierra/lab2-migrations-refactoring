@@ -1,0 +1,31 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# IDE and editor files
+.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+/api
+/dist
+/build
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
